@@ -20,7 +20,10 @@ def main():
     # 3. Prikaz svih proizvoda i ukupne vrednosti inventara
     manager.display_all_products()
     manager.display_total_value()
-
+# Testiranje uklanjanja proizvoda
+    manager.remove_product_by_name("Miš Logitech")
+    manager.display_all_products()
+    manager.display_total_value()
 if __name__ == "__main__":
     main()
     

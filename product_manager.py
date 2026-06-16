@@ -40,4 +40,17 @@ class ProductManager:
         """
         value = self.total_inventory_value()
         print(f"Ukupna vrednost celog inventara: {value:.2f} RSD")
+   
+    def remove_product_by_name(self, name: str):
+        """
+        Uklanja proizvod iz inventara na osnovu njegovog imena.
+        """
+        initial_count = len(self.products)
+        # Filtriramo listu tako da zadržimo sve proizvode OSIM onog sa unesenim imenom
+        self.products = [product for product in self.products if product.name.lower() != name.lower()]
         
+        if len(self.products) < initial_count:
+            print(f"\n[BRISANJE] Proizvod '{name}' je uspešno uklonjen iz inventara.")
+        else:
+            print(f"\n[BRISANJE] Proizvod '{name}' nije pronađen u inventaru.")
+            
