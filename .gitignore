@@ -1,0 +1,9 @@
+# Ignoriši konfiguracione fajlove sa osetljivim podacima
+config.json
+
+# Ignoriši sve snimke ekrana (screenshots) u projektu
+*.png
+
+# Ignoriši sistemske Python keš foldere
+__pycache__/
+*.pyc
